@@ -1,0 +1,38 @@
+body{
+
+justify-content: center;
+
+align-items: center;
+
+display: flex;
+
+height: 100vh;
+
+background-image: url(um.jpg);
+
+background-repeat: no-repeat;
+
+background-size: cover;
+
+}
+
+DIV{
+ 
+background-color: rgb(81, 161, 72);
+
+height: 400px;
+width: 400px;
+
+justify-content: center;
+
+align-items: center;
+
+display: flex;
+
+flex-direction: column;
+
+background: linear-gradient(90deg, rgb(7, 91, 22), rgb(118, 156, 12));
+
+border-radius: 10px;
+
+}
